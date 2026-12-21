@@ -90,4 +90,4 @@ modprobe -r aic8800_fdrv aic_load_fw; modprobe aic_load_fw; modprobe aic8800_fdr
 
 ## 授权
 
-MIT
+MITNC-1.0（MIT + NO CLAUDE），见 [LICENSE](LICENSE)。协议原文：[the-shop/mitnc](https://github.com/the-shop/mitnc)。
