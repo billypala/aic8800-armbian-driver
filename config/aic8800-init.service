@@ -1,0 +1,12 @@
+[Unit]
+Description=AIC8800 USB WiFi init (modeswitch + module load)
+After=local-fs.target
+Wants=local-fs.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/aic8800-init.sh
+
+[Install]
+WantedBy=multi-user.target
